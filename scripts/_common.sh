@@ -139,3 +139,17 @@ myynh_fix_file_permissions() {
     chown -c -R "$app:$app" "$data_dir"
     chmod -c u+rwx,g+rwx,o-rwx "$data_dir"
 }
+
+myynh_setup_docker() {
+    (
+        set -x
+
+        # Add the app system user to "docker" user group:
+        usermod -aG docker $app
+
+        cd "$data_dir/"
+        docker compose down -v
+        docker compose up --build
+        make messages
+    )
+}

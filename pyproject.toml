@@ -1,11 +1,11 @@
 [project]
-name = "django_example_ynh"
+name = "rzo_coeur_api_ynh"
 dynamic = ["version"]
-description = "Demo YunoHost Application to demonstrate the integration of a Django project under YunoHost."
+description = "YunoHost Application for le resos du coeur db."
 license = {text = "GPL-3.0-or-later"}
 readme = "README.md"
 authors = [
-    {name = 'Jens Diemer', email = 'django_example_ynh@jensdiemer.de'}
+    {name = 'Clement Viel', email = 'vielclement@gmail.com'}
 ]
 
 # Until we can update to Django 5.2, we need to stay with Python <3.14
@@ -157,21 +157,22 @@ applied_migrations = [
 ]
 
 [manageprojects.cookiecutter_context.cookiecutter]
-project_name = "Django Example"
-project_id = "django_example"
-full_name = "Jens Diemer"
-github_username = "jedie"
-author_email = "django_example_ynh@jensdiemer.de"
-upstream_pkg_name = "django_example"
-upstream_pkg_app_name = "django_example"
-upstream_pkg_project_name = "django_example"
-upstream_url = "https://github.com/jedie/django-example"
-ynh_app_pkg_name = "django_example_ynh"
-ynh_app_url = "https://github.com/YunoHost-Apps/django_example_ynh"
-bug_tracker_url = "https://github.com/jedie/django-example/issues"
-upstream_version = "0.2.0"
+project_name = "Rzo Coeur API"
+project_id = "rzo_coeur_api"
+full_name = "Gautier Bayle"
+github_username = "gaut_b"
+author_email = "gautier.bayle@gmail.com"
+upstream_pkg_name = "rzo_coeur_api"
+upstream_pkg_app_name = "rzo_coeur_api"
+upstream_pkg_project_name = "rzo_coeur_api"
+upstream_url = "https://github.com/gaut-b/rzo_coeur_api"
+ynh_app_pkg_name = "rzo_coeur_api_ynh"
+ynh_app_url = "https://github.com/ClementViel/rzo_coeur_api_ynh"
+bug_tracker_url = "https://github.com/gaut-b/rzo_coeur_api/issues"
+upstream_version = "0.1.0"
 ynh_suffix_version = "ynh6"
-package_description = "Demo YunoHost Application to demonstrate the integration of a Django project under YunoHost."
+package_description = "Database for leresos.com project"
 license = "GPL-3.0-or-later"
 _template = "https://github.com/jedie/cookiecutter_templates/"
-_output_dir = "~/repos_ynh/django_example_ynh"
+
+
